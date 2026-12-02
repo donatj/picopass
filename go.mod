@@ -1,4 +1,4 @@
-module picopass
+module github.com/donatj/picopass
 
 go 1.24
 
